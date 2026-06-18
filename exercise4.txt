@@ -1,0 +1,45 @@
+Classifiers:
+
+SVM
+from sklearn.svm import SVC
+SVC(kernel="linear", C=0.02)
+SVC(kernel="rbf", C=0.9)
+
+DT
+from sklearn.tree import DecisionTreeClassifier
+DecisionTreeClassifier(max_depth=10, random_state=42),
+
+KNN
+from sklearn.neighbors import KNeighborsClassifier
+KNeighborsClassifier(3),
+
+Boost
+from sklearn.ensemble import AdaBoostClassifier
+AdaBoostClassifier(algorithm="SAMME", random_state=42),
+
+RF
+from sklearn.ensemble import RandomForestClassifier
+RandomForestClassifier(max_depth=5, n_estimators=10, max_features=2, random_state=42 ),
+
+NN
+from sklearn.neural_network import MLPClassifier
+MLPClassifier(alpha=1, max_iter=1000, random_state=42),
+
+Group 1 (Cloud): SVM (kernel=rbf), NN
+Group 2 (Gymbros): DT, NN
+Group 3 (BioBits): KNN, NN
+Group 4 (MineMe): Boost, NN
+Group 5 (Finance Bros): RF, NN
+Group 6 (The Outliers): SVM (kerlel=linear), NN
+
+Task:
+
+- analysis of two datasets, 'breast_cancer' and 'mushroom', by two algorithms, please create a Python script
+similar to 'nbtestres.py'; results of the analysis are the confusion matrix, accuracy, error, specificity, and sensitivity.
+
+- preparing a three-slide presentation about the SVM, or DT, or KNN, or Boost, or RF algorithm. The proposed agenda:
+slide 1 - algorithm name, group name, member names;
+slide 2 - diagram about the basic idea of the algorithm; please explain this algorithm to the group;
+slide 3 - the results of experiments. Explain to the group. At least one diagram.
+
+- present the algorithm and its results on the Friday session (10-15 minutes per group)
